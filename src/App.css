@@ -1,0 +1,80 @@
+/* src/App.css - gaya gabungan: Daftar Tugas + Catatan Keuangan */
+.wadah { max-width: 680px; margin: 32px auto; padding: 0 20px; font-family: Arial, sans-serif; color: #1F2937; }
+.judul { color: #1B365D; margin-bottom: 4px; }
+.subjudul { color: #6B7280; margin-top: 0; margin-bottom: 20px; }
+.kaki { text-align: center; color: #9CA3AF; font-size: 12px; margin: 24px 0; }
+
+/* Navigasi tab */
+.tab-bar { display: flex; gap: 4px; padding: 4px; margin-bottom: 20px; background: #EEF2F7; border-radius: 10px; }
+.tab { flex: 1; padding: 10px 12px; border: none; border-radius: 8px; background: transparent; color: #1B365D; font-weight: bold; font-size: 14px; cursor: pointer; }
+.tab:hover:not(.aktif) { background: #DDE5EF; }
+.tab.aktif { background: #1B365D; color: #FFFFFF; }
+
+/* Kartu */
+.kartu { background: #FFFFFF; border: 1px solid #D0D7DE; border-radius: 10px; padding: 20px; margin-bottom: 20px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08); }
+.kartu h2 { margin-top: 0; font-size: 18px; color: #1B365D; }
+
+/* Tata letak */
+.baris { display: flex; gap: 8px; }
+.dua-kolom { gap: 12px; margin-top: 12px; }
+.kolom { flex: 1; display: flex; flex-direction: column; }
+
+/* Formulir */
+.label { display: block; font-size: 13px; font-weight: bold; color: #374151; margin: 12px 0 6px; }
+.kolom .label { margin-top: 0; }
+.input { width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid #D0D7DE; border-radius: 6px; font-size: 14px; background: #FFFFFF; }
+.baris > .input { flex: 1; width: auto; }
+.input:focus { outline: 2px solid #1B365D; outline-offset: 1px; }
+
+/* Tombol */
+.tombol { padding: 10px 16px; border: none; border-radius: 6px; background: #1B365D; color: #FFFFFF; font-weight: bold; cursor: pointer; }
+.tombol:hover:not(:disabled) { opacity: 0.9; }
+.tombol:disabled { background: #9CA3AF; cursor: not-allowed; }
+.tombol.penuh { width: 100%; margin-top: 16px; }
+.tombol-merah { background: #DC2626; }
+.tombol-kecil { padding: 6px 10px; font-size: 12px; }
+
+.galat { color: #DC2626; font-size: 13px; margin: 6px 0 0; }
+.kosong { color: #6B7280; text-align: center; font-style: italic; padding: 12px 0; }
+.ringkasan { font-size: 14px; color: #374151; }
+
+/* Daftar Tugas */
+.daftar { list-style: none; padding: 0; margin: 0; }
+.item { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid #E5E7EB; }
+.item span { flex: 1; }
+.selesai { text-decoration: line-through; color: #9CA3AF; }
+
+/* Tugas 1: filter */
+.filter { margin-bottom: 12px; flex-wrap: wrap; }
+.tombol-filter { background: #FFFFFF; color: #1B365D; border: 1px solid #1B365D; }
+.tombol-filter:hover { background: #EEF2F7; }
+.tombol-filter.aktif { background: #1B365D; color: #FFFFFF; }
+
+/* Tugas 2: hapus semua selesai */
+.hapus-selesai { margin-top: 16px; width: 100%; }
+
+/* Tugas 3: warna pemasukan & pengeluaran */
+.masuk { color: #15803D; }
+.keluar { color: #DC2626; }
+
+.ringkasan-saldo { text-align: center; }
+.saldo-label { margin: 0; font-size: 13px; color: #6B7280; }
+.saldo-angka { margin: 4px 0 8px; font-size: 32px; font-weight: bold; color: #1B365D; }
+.saldo-angka.keluar { color: #DC2626; }
+.mini { flex: 1; display: flex; flex-direction: column; gap: 4px; padding: 12px; border-radius: 8px; font-size: 13px; color: #374151; }
+.mini strong { font-size: 16px; }
+.masuk-bg { background: #F0FDF4; }
+.keluar-bg { background: #FEF2F2; }
+
+.item-transaksi { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #E5E7EB; }
+.item-transaksi:last-child { border-bottom: none; }
+.info { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.ket { font-weight: bold; overflow-wrap: anywhere; }
+.tanggal { font-size: 12px; color: #6B7280; }
+.nominal { font-weight: bold; white-space: nowrap; }
+
+@media (max-width: 480px) {
+  .dua-kolom { flex-direction: column; }
+  .saldo-angka { font-size: 26px; }
+  .tab { font-size: 13px; padding: 10px 6px; }
+}
