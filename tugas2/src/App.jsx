@@ -66,7 +66,7 @@ function App() {
       : daftarTransaksi.filter((t) => t.jenis === filter);
 
   
-  const tabFilter = (
+const tabFilter = (
     <div className="tab" role="group" aria-label="Filter transaksi">
       {OPSI_FILTER.map((opsi) => (
         <button
