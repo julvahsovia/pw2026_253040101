@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+  background-color: #000000;
+  color: #000000;
+}
+
+/* Sembunyikan scrollbar pada carousel */
+.tanpa-scrollbar {
+  scrollbar-width: none;
+}
+.tanpa-scrollbar::-webkit-scrollbar {
+  display: none;
+}
