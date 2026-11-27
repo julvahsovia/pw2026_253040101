@@ -1,13 +1,13 @@
 // components/Navbar.tsx
-'use client';
+"use client";
 
-import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const daftarLink = [
-  { href: '/', label: 'Beranda' },
-  { href: '/buku', label: 'Katalog Buku' },
-  { href: '/tentang', label: 'Tentang' },
+  { href: "/", label: "Beranda" },
+  { href: "/buku", label: "Katalog Buku" },
+  { href: "/tentang", label: "Tentang" },
 ];
 
 export default function Navbar() {
@@ -21,21 +21,11 @@ export default function Navbar() {
         </Link>
         <ul className="flex items-center gap-2">
           {daftarLink.map((item) => {
-            const aktif =
-              item.href === '/'
-                ? pathname === '/'
-                : pathname.startsWith(item.href);
+            const aktif = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
 
             return (
               <li key={item.href}>
-                <Link
-                  href={item.href}
-                  className={`rounded-lg px-3 py-2 text-sm font-medium transition ${
-                    aktif
-                      ? 'bg-slate-900 text-white'
-                      : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
-                  }`}
-                >
+                <Link href={item.href} className={`rounded-lg px-3 py-2 text-sm font-medium transition ${aktif ? "bg-slate-900 text-white" : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"}`}>
                   {item.label}
                 </Link>
               </li>
