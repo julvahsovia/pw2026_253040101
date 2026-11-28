@@ -1,5 +1,3 @@
-// components/KatalogInteraktif.tsx
-// Client Component: mencari, menyaring genre, dan mengurutkan film.
 'use client';
 
 import { useState } from 'react';
@@ -13,7 +11,7 @@ export default function KatalogInteraktif({ film }: { film: Film[] }) {
   const [genre, setGenre] = useState<Genre | 'Semua'>('Semua');
   const [urutan, setUrutan] = useState<Urutan>('populer');
 
-  // Nilai turunan: dihitung dari state, tidak disimpan sebagai state baru
+  
   const hasil = film
     .filter((f) => genre === 'Semua' || f.genre === genre)
     .filter((f) => {

@@ -1,4 +1,3 @@
-// app/page.tsx
 import Image from 'next/image';
 import Link from 'next/link';
 import { daftarFilm } from '@/data/film';
@@ -10,7 +9,6 @@ import PosterFilm from '@/components/PosterFilm';
 import TombolFavorit from '@/components/TombolFavorit';
 
 export default function HomePage() {
-  // Film unggulan di banner: Interstellar
   const unggulan = daftarFilm.find((f) => f.id === 'interstellar') ?? daftarFilm[0];
   const terbaru = [...daftarFilm].sort((a, b) => b.tahun - a.tahun);
   const populer = [...daftarFilm].sort((a, b) => b.penyuka - a.penyuka).slice(0, 4);

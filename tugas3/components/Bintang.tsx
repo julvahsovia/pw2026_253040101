@@ -1,4 +1,3 @@
-// components/Bintang.tsx
 import { jumlahBintang } from '@/lib/genre';
 
 export default function Bintang({ rating, besar = false }: { rating: number; besar?: boolean }) {

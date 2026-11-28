@@ -1,5 +1,3 @@
-// data/film.ts
-// Data film sungguhan (10 film, semuanya punya poster). Rating = perkiraan rating IMDb (skala 10).
 export type Genre = 'Aksi' | 'Fiksi Ilmiah' | 'Drama' | 'Animasi' | 'Horor';
 
 export type Film = {

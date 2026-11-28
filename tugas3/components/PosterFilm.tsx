@@ -1,4 +1,3 @@
-// components/PosterFilm.tsx
 import Image from 'next/image';
 import type { Film } from '@/data/film';
 

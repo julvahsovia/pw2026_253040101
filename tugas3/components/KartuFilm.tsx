@@ -1,4 +1,3 @@
-// components/KartuFilm.tsx
 import Link from 'next/link';
 import type { Film } from '@/data/film';
 import PosterFilm from './PosterFilm';

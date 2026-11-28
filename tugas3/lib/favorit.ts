@@ -1,6 +1,3 @@
-// lib/favorit.ts
-// Menyimpan daftar id film favorit di localStorage, lalu memberi tahu
-// semua komponen yang sedang memakainya setiap kali datanya berubah.
 const KUNCI = 'filmku-favorit';
 const EVENT = 'filmku-favorit-berubah';
 

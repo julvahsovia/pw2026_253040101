@@ -1,5 +1,3 @@
-// components/CarouselFilm.tsx
-// Client Component: daftar film yang bisa digeser dengan tombol panah.
 'use client';
 
 import Link from 'next/link';

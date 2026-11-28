@@ -1,5 +1,3 @@
-// components/FormKontak.tsx
-// Client Component: formulir terkendali dengan validasi sederhana.
 'use client';
 
 import { useState } from 'react';
