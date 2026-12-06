@@ -1,6 +1,5 @@
 import { getAllDestinations } from "@/lib/destinationStore";
 
-// GET: Mengambil seluruh data destinasi
 export async function GET() {
   return Response.json({
     success: true,
@@ -9,7 +8,6 @@ export async function GET() {
   });
 }
 
-// POST: Menambahkan destinasi baru
 export async function POST(request) {
   try {
     const body = await request.json();
